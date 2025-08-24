@@ -1,0 +1,341 @@
+@import url('https://font.googleapics.com/com/css2?family=Poppins:wght@200;300;400;500;600;700@display=swap');
+
+* {
+    font-size: 'Poppins', sans-serif;
+    margin: 0;
+    padding: auto;
+    box-sizing: border-box;
+    scroll-padding: 4px;
+    scroll-behavior: smooth;
+    list-style: none;
+    text-decoration: none;
+}
+
+section {
+  width: 100%;
+
+
+}
+
+body {
+    background-color: rgb(5, 43, 38);
+    width: 100%;
+}
+
+nav {
+    display: flex;
+    position: absolute;
+    justify-content: space-between;
+    top: 0;
+    right: 0;
+    width: 100%;
+    padding: 10px 100px;
+    align-items: center;
+    z-index: 1000;
+    background-color: rgb(5, 43, 38);
+    border-radius: 2px 3px 5px 9px;
+}
+
+.nav-icon img {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    background-color: black;
+}
+
+.nav-Items {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    color: white;
+    align-items: center;
+    font-size: 20px;
+}
+
+.Home {
+    width: 100%;
+    min-height: 100dvh;
+   background-image: url(/assets/nn4.jpg);
+   background-size: cover;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgba(127, 255, 212, 0.26);
+    border-radius: 2px 50px 5px 9px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, auto));
+    gap: 1.5px;
+}
+
+.hero {
+    border-radius: 950px 320px 950px 10px;
+    background-color: rgba(0, 255, 255, 0.075);
+}
+.hero:hover{
+    transition: 3s;
+    transform: scale(1.1);
+    cursor:pointer;
+}
+.home-text {
+    font-size: 100%;
+    background-color: rgb(4, 134, 185);
+    padding: 50px;
+    width: 100%;
+    border-radius: 20px 90px 50px 90px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    transition: 10s;
+}
+
+.home-text:hover {
+    zoom: 105%;
+
+}
+
+.card1 {
+    background-color: rgba(8, 177, 121, 0.411);
+    width: 100%;
+    padding: 50px;
+    border-radius: 2px 9px 5px 9px;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    justify-items: center;
+    transition: 10s;
+
+
+
+}
+.card1:hover {
+    transform: scale(1.2);
+    cursor:pointer;
+}
+.card2 {
+    background-color: rgba(5, 43, 38, 0.493);
+    width: 100%;
+    padding: 50px;
+    border-radius: 5px 3px 5px 9px;
+}
+
+.card3 {
+    background-color: rgba(0, 20, 29, 0.568);
+    width: 100%;
+    padding: 20px;
+    border-radius: 20px 30px 50px 90px;
+
+}
+
+
+
+.About {
+    width: 100%;
+    background-color: rgb(0, 20, 29);
+    border-radius: 2px 20px 5px 9px;
+}
+
+.about-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, auto));
+    gap: 1.5px;
+    padding: 50px;
+    gap: 3px;
+    transition: 10s;
+}
+
+.about1 {
+    background-color: rgb(8, 177, 121);
+    width: 100%;
+    padding: 20px;
+    border-radius: 2px 5px 5px 9px;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    justify-items: center;
+    transition: 10s;
+    margin-top: 5%;
+
+}
+.about1:hover {
+    transform: scale(1.1);
+    cursor:pointer;
+}
+.about2 {
+    background-color: rgb(5, 43, 38);
+    width: 100%;
+    padding: 30px;
+    border-radius: 5px 3px 5px 9px;
+}
+
+.about3 {
+    background-color: rgb(0, 20, 29);
+    width: 100%;
+    padding: 20px;
+    border-radius: 20px 30px 50px 90px;
+
+}
+span img{
+    height: 90%;
+    width: 50%;
+    margin-bottom: -70%;
+    border-radius: 950px 950px 950px 10px;
+    background-color: rgba(0, 255, 255, 0.075);
+    
+}
+.Education img {
+    
+    border-radius: 30px 50px 20px 90px;
+}
+.skills {
+    background-color: rgba(0, 20, 29, 0.438);
+    border-radius: 3px 5px 12px 9px;
+}
+
+.skills-rate {
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    justify-items: center;
+    background-color: rgb(0, 82, 54);
+    border-radius: 5px 12px 8px 9px;
+    padding: 50px;
+}
+
+.box {
+
+    background-color: aquamarine;
+    border-radius: 50px 50px 20px 10px;
+    width: 100%;
+    padding: 20px;
+    color: white;
+    font-size: 20px;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    justify-items: center;
+    gap: 2px;
+    margin-right: -20%;
+
+}
+.detail:hover{
+    transition: 2s;
+    transform: scale(1.1);
+    cursor:pointer;
+}
+.box:hover{
+    transition: 10s;
+    transform: scale(1.1);
+    cursor:pointer;
+}
+.display{
+    display: flex   ;
+    flex-direction: row;
+    width: 100%;
+}
+
+.add-img{
+   
+    margin-top: -40%;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    justify-items: center;
+}
+.add-img:hover{
+    transition: 5s;
+    transform: scale(1.1);
+    cursor:pointer;
+}
+.add-img img {
+    border-radius: 950px 950px 950px 950px;
+    
+    width: 55%;
+    justify-content: end;
+    align-items: end;
+    align-content: end;
+}
+.st1 {
+    background-color: rgb(5, 27, 27);
+    width: 50%;
+    padding: 5px;
+    border-radius: 5px 12px 2px 3px;
+}
+
+.st2 {
+    background-color: rgb(1, 129, 129);
+    width: 60%;
+    margin-left: 10%;
+    padding: 5px;
+    border-radius: 5px 12px 2px 3px;
+}
+
+.st3 {
+    background-color: rgb(0, 107, 107);
+    width: 70%;
+    margin-left: 20%;
+    padding: 5px;
+    border-radius: 5px 12px 2px 3px;
+}
+
+.st4 {
+    background-color: rgb(5, 42, 85);
+    width: 80%;
+    margin-left: 30%;
+    padding: 5px;
+    border-radius: 5px 12px 2px 3px;
+}
+
+.st5 {
+    background-color: rgb(3, 68, 68);
+    width: 90%;
+    margin-left: 40%;
+    padding: 5px;
+    border-radius: 5px 12px 2px 3px;
+}
+
+.st6 {
+    background-color: rgb(17, 39, 39);
+    width: 100%;
+    margin-left: 50%;
+    padding: 5px;
+    border-radius: 9px 9px 2px 6px;
+}
+
+.other-skills img {
+    border-radius: 90px 30px 20px 60px;
+    width: 100%;
+}
+
+.other-skills {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(17px, auto));
+    gap: 5px;
+    margin-top: 3px;
+    border-radius: 5px 9px 2px 6px;
+    background-color: rgb(17, 39, 39);
+    padding: 100px;
+}
+.other-skills img:hover{
+   transform: scale(1.2);
+}
+.skills-img{
+    padding: 0.5px;
+    border-radius: 5px 9px 2px 6px;
+    background-color: rgb(11, 59, 43);
+}
+.skills-img1{
+    padding: 0.5px;
+    border-radius: 5px 6px 2px 9px;
+    background-color: rgb(4, 68, 94);
+}
+.Education-list{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(17px, auto));
+    width: 100%;
+}
+.skills-img11{
+    width: 100%;
+}
+.skills-img11 img {
+    width: 50%;
+    border-radius: 90px 30px 90px 60px;
+}
